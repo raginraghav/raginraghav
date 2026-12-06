@@ -1,6 +1,6 @@
 ### Hi, I'm Ragin KP 👋
 
-I lead data and analytics teams. For close to two decades I've worked on turning operational data into decisions people actually use, across IT operations, presales, HR and renewals.
+I lead data and analytics teams. For close to two decades I've worked on turning data into decisions people actually use, across sales, presales, renewals, HR and IT operations.
 
 Right now I lead an analytics team across India and Malaysia, based in Bangalore. Most of my recent work sits where Power BI, Microsoft Fabric and AI assistants meet: getting reports built faster and more consistently, and giving business users a sensible way to ask questions of their data.
 
