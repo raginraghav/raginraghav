@@ -6,12 +6,13 @@ Right now I lead an analytics team across India and Malaysia, based in Bangalore
 
 **What I work with**
 
-`Power BI` · `DAX` · `Microsoft Fabric` · `Azure` · `SQL` · `Salesforce analytics` · `Copilot Studio` · `GitHub Copilot`
+`Power BI` · `DAX` · `Microsoft Fabric` · `Azure` · `SQL` · `Salesforce analytics` · `Claude` · `GitHub Copilot` · `Copilot Studio`
 
 **What you'll find here**
 
 | Project | What it is |
 |---|---|
+| [AI-assisted Power BI development](https://github.com/raginraghav/ai-powerbi-development) | How I use Claude and GitHub Copilot to build Power BI dashboards faster, with the workflow, setup, instruction files and a worked example |
 | [Multi-agent analytics assistant](https://github.com/raginraghav/copilot-analytics-agent) | An orchestrator agent in Copilot Studio that routes questions to sales, operations and renewals specialists, each reasoning like a senior analyst |
 | [Power BI prompt library](https://github.com/raginraghav/powerbi-copilot-prompt-library) | A structured set of GitHub Copilot prompts that standardises how a team builds, improves and models Power BI reports |
 | [Power BI training programme](https://github.com/raginraghav/powerbi-training) | A five-module course that takes analysts from fundamentals to advanced DAX, modelling, performance tuning and row-level security |
