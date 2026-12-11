@@ -18,6 +18,17 @@ Right now I lead an analytics team across India and Malaysia, based in Bangalore
 | [Power BI training programme](https://github.com/raginraghav/powerbi-training) | A five-module course that takes analysts from fundamentals to advanced DAX, modelling, performance tuning and row-level security |
 | [Service task analytics](https://github.com/raginraghav/itsm-service-analytics) | An ITSM reporting model and dashboard design, built on synthetic data |
 
+**Career**
+
+| When | Role | Where |
+|---|---|---|
+| 2016 – now | **Data Informatics Manager**: leading analytics across IT service delivery, sales, presales, renewals, finance and HR; bringing AI into the practice with Fabric data agents, Power BI Copilot and GitHub Copilot | NTT DATA, Bangalore |
+| 2014 – 2016 | **Senior Business Analyst**: automated pricing and financial analysis, revenue management dashboards | HPE (Blue Crimson Payroll) |
+| 2011 – 2014 | **MIS Executive**: revenue, usage and churn analysis for telecom value-added services | OnMobile Global |
+| 2007 – 2011 | **MIS Executive**: automated financial and operational reporting for international clients | Aditya Birla Minacs |
+
+[Full timeline, education and certifications →](https://raginraghav.github.io/#experience)
+
 **Things I care about**
 
 - Reports that answer a real question, not reports that list every column
